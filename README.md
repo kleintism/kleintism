@@ -25,7 +25,7 @@ Um I actually dk how to edit github readmes. Read [Fluffle](https://fluffle.cc/K
 </p>
 
 <p align="center">
-Layout created by <a href="https://github.com/Teratophilia" class="button">@Teratophilia</a> <3 Thank you!
+Layout created by <a href="https://github.com/fiilthydog" class="button">@fiilthydog</a> <3 Thank you!
 
 *******
 *******
